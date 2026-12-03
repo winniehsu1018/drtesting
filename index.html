@@ -609,7 +609,12 @@
             <div class="form-group">
                 <label for="defectQty">製程產出不良數量(pcs)</label>
                 <input type="text" id="defectQty" inputmode="numeric" pattern="[0-9]*"
-                    value="0" onkeydown="jumpToNext(event, 'unitSeconds')" disabled>
+                    value="0" onkeydown="jumpToNext(event, 'defectReason')" disabled>
+            </div>
+
+            <div class="form-group">
+                <label for="defectReason">不良原因 (選填)</label>
+                <input type="text" id="defectReason" onkeydown="jumpToNext(event, 'unitSeconds')" disabled>
             </div>
 
             <!-- 單件秒數 -->
@@ -1711,7 +1716,7 @@ function checkUserPermission(userId, displayName) {
 
     function unlockFormFields() {
         const fieldsToUnlock = [
-            'endTime', 'workingHoursDisplay', 'qty', 'defectQty', 'unitSeconds',
+            'endTime', 'workingHoursDisplay', 'qty', 'defectQty', 'defectReason', 'unitSeconds',
             'addInvalidBtn', 'remark', 'submitBtn'
         ];
 
@@ -2862,6 +2867,7 @@ function fetchLastRecord() {
             workingHours: workingHours,
             qty: qty,
             defectQty: defectQty,
+            defectReason: document.getElementById('defectReason').value.trim(),
             unitSeconds: unitSeconds,
             invalidItems: invalidItems,
             remark: document.getElementById('remark').value
@@ -2888,6 +2894,7 @@ function fetchLastRecord() {
             <b>結束時間：</b>${data.endTime || '（未填）'}<br>
             <b>完成數量：</b>${data.qty} pcs<br>
             <b>製程產出不良數量(pcs)：</b>${data.defectQty}<br>
+            <b>不良原因：</b><span id="summaryDefectReason"></span><br>
             <b>單件工時(sec)：</b>${data.unitSeconds || 0} 秒<br>
         `;
 
@@ -2903,6 +2910,7 @@ function fetchLastRecord() {
         }
 
         document.getElementById('summaryText').innerHTML = html;
+        document.getElementById('summaryDefectReason').textContent = data.defectReason || '（未填）';
         document.getElementById('confirmModal').style.display = 'flex';
     }
 
@@ -3022,6 +3030,7 @@ function fetchLastRecord() {
     function resetFormAfterSubmit() {
         document.getElementById('qty').value = '';
         document.getElementById('defectQty').value = '0';
+        document.getElementById('defectReason').value = '';
         document.getElementById('unitSeconds').value = '';
         document.getElementById('startTime').value = '';
         document.getElementById('endTime').value = '';
