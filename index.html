@@ -404,62 +404,6 @@
         .light-login-btn:hover { background:#0056b3; }
         .light-login-btn:disabled { background:#cccccc; cursor:not-allowed; }
 
-
-        [hidden] { display: none !important; }
-        .report-tabs { display:flex; gap:8px; margin-bottom:20px; }
-        .report-tabs button { flex:1; width:auto; padding:12px 8px; font-size:16px; border:1px solid #007bff; border-radius:5px; }
-        .report-tabs button[aria-selected="false"] { background:white; color:#0056b3; }
-        .container.equipment-query-open { max-width:1600px; width:100%; min-width:0; box-sizing:border-box; }
-        #equipmentQueryPanel { min-width:0; }
-        .equipment-reminder { margin:0 0 14px; padding:6px 10px; border-left:3px solid #7c9db8; font-size:14px; line-height:1.55; color:#43525e; }
-        .equipment-reminder p { margin:4px 0; }
-        .equipment-filters { display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:10px 12px; align-items:end; margin-bottom:12px; }
-        .equipment-filters label { min-width:0; margin:0; }
-        .equipment-filters input:not([type="radio"]), .equipment-filters select { display:block; box-sizing:border-box; width:100%; min-width:0; max-width:100%; height:44px; margin-top:5px; font-size:16px; }
-        .equipment-filters input[type="date"] { appearance:none; -webkit-appearance:none; line-height:normal; }
-        .equipment-filters input[type="date"]::-webkit-date-and-time-value { text-align:left; }
-        .equipment-filters button { width:auto; height:44px; padding:10px 18px; margin:0; }
-        .equipment-range { grid-column:1/-1; min-width:0; margin:0; padding:0; border:0; }
-        .equipment-range legend { padding:0; margin-bottom:5px; color:#555; font-weight:bold; }
-        .equipment-range-options { display:flex; flex-wrap:wrap; gap:8px; }
-        .equipment-range-options label { display:flex; align-items:center; gap:6px; padding:8px 12px; border:1px solid #ccd5dd; border-radius:5px; font-weight:normal; cursor:pointer; }
-        .equipment-range-options label:has(input:checked) { border-color:#007bff; background:#edf5ff; color:#0056b3; }
-        .equipment-range-options input { width:18px; height:18px; padding:0; margin:0; }
-        .equipment-machine-picker { position:relative; min-width:0; }
-        .equipment-machine-input { display:flex; align-items:end; gap:4px; }
-        .equipment-filters #equipmentMachine { font-size:16px; }
-        .equipment-filters .equipment-machine-clear { flex:0 0 36px; width:36px; padding:0; margin-top:5px; }
-        .equipment-machine-options { position:absolute; top:100%; left:0; right:0; max-width:100%; box-sizing:border-box; z-index:1000; max-height:240px; overflow-y:auto; overscroll-behavior:contain; -webkit-overflow-scrolling:touch; background:white; border:1px solid #ccd5dd; border-radius:5px; box-shadow:0 4px 12px #0002; }
-        .equipment-filters .equipment-machine-option { display:block; width:100%; height:46px; min-height:46px; box-sizing:border-box; font-size:16px; line-height:1.25; margin:0; padding:10px 12px; text-align:left; background:white; color:#333; border:0; border-bottom:1px solid #edf0f2; border-radius:0; touch-action:pan-y; }
-        .equipment-filters .equipment-machine-option:hover, .equipment-filters .equipment-machine-option[aria-selected="true"] { background:#edf5ff; color:#0056b3; }
-        .equipment-machine-options p { padding:8px 12px; margin:0; font-size:14px; color:#666; }
-        #equipmentStatusResult { width:100%; max-width:100%; overflow-x:auto; -webkit-overflow-scrolling:touch; }
-        .equipment-status-table { table-layout:fixed; border-collapse:collapse; font-size:13px; font-variant-numeric:tabular-nums; -webkit-text-size-adjust:100%; text-size-adjust:100%; }
-        .equipment-status-table th, .equipment-status-table td { padding:6px 4px; line-height:1.4; text-align:center; vertical-align:middle; border-bottom:1px solid #d5dce1; white-space:nowrap; box-sizing:border-box; }
-        .equipment-status-table tbody tr { height:44px; }
-        .equipment-status-table thead th { background:#FFFFFF; white-space:normal; overflow-wrap:break-word; line-height:1.4; }
-        .equipment-status-table tbody tr:nth-child(odd) { background:#EAF1F8; }
-        .equipment-status-table tbody tr:nth-child(even) { background:#FFFFFF; }
-        .equipment-status-table tbody td { background:transparent; }
-        .equipment-status-table th:nth-child(n+11):nth-child(-n+16), .equipment-status-table td:nth-child(n+11):nth-child(-n+16) { text-align:center; border-left:1px solid #DDE3EA; }
-        .equipment-status-table th:nth-child(11), .equipment-status-table td:nth-child(11) { border-left:2px solid #BCC8D4; }
-        .equipment-status-table th:nth-child(16), .equipment-status-table td:nth-child(16) { border-right:1px solid #DDE3EA; }
-        .equipment-status-table tbody td.equipment-unreported-gap { background:#FCE8E6; color:#B42318; font-weight:bold; }
-        .equipment-status-table td:nth-child(4), .equipment-status-table td:nth-child(5) { text-align:left; white-space:normal; overflow-wrap:anywhere; }
-        .equipment-status-table td:nth-child(3) { text-align:left; }
-        .equipment-status-table td:last-child { text-align:left; white-space:pre-wrap; overflow-wrap:anywhere; }
-        .equipment-status-table td:last-child p { margin:4px 0; }
-        @media (max-width:600px) {
-            .container.equipment-query-open { padding:14px; }
-            #equipmentQueryPanel h2 { font-size:21px; margin:12px 0; }
-            .equipment-filters { grid-template-columns:repeat(2,minmax(0,1fr)); gap:9px 8px; }
-            #equipmentDateLabel, #equipmentQueryButton { grid-column:1/-1; }
-            .equipment-range-options label { flex:1; justify-content:center; padding:8px 4px; font-size:14px; }
-            .equipment-reminder { margin-bottom:12px; padding:4px 8px; }
-        }
-        @media (max-width:360px) {
-            .equipment-filters { grid-template-columns:minmax(0,1fr); }
-        }
     </style>
 </head>
 
@@ -482,11 +426,6 @@
 
     <!-- 原始表單畫面 (預設隱藏，通過驗證後顯示) -->
     <div id="mainFormView" style="display: none;">
-        <nav class="report-tabs" role="tablist" aria-label="日報功能">
-            <button type="button" id="reportTab" role="tab" aria-controls="reportTabPanel" aria-selected="true">生產日報填寫</button>
-            <button type="button" id="equipmentTab" role="tab" aria-controls="equipmentQueryPanel" aria-selected="false" tabindex="-1">機台工時查詢</button>
-        </nav>
-        <div id="reportTabPanel" role="tabpanel" aria-labelledby="reportTab">
         <h2>CNC 生產日報回報</h2>
 
         <div id="successBanner" role="status" aria-live="polite"></div>
@@ -658,13 +597,19 @@
                     required
                     placeholder="請輸入完成數量 (若無產出可填 0)"
                     oninput="this.value = this.value.replace(/\D/g, '')"
-                    onkeydown="jumpToNext(event, 'unitSeconds')" 
+                    onkeydown="jumpToNext(event, 'defectQty')"
                     onkeyup="if(event.key === 'Enter' || event.keyCode === 13) { event.preventDefault(); }"
                     disabled
                 >
                 <div class="time-hint">
                     💡 只能輸入純數字，系統會自動過濾符號
                 </div>
+            </div>
+
+            <div class="form-group">
+                <label for="defectQty">製程產出不良數量(pcs)</label>
+                <input type="text" id="defectQty" inputmode="numeric" pattern="[0-9]*"
+                    value="0" onkeydown="jumpToNext(event, 'unitSeconds')" disabled>
             </div>
 
             <!-- 單件秒數 -->
@@ -762,8 +707,6 @@
             </button>
 
             <div id="effectiveMinutesHint" class="time-hint" aria-live="polite"></div>
-            <div id="remainingInvalidMinutes" class="time-hint" aria-live="polite"></div>
-            <div id="invalidBudgetWarning" style="color:#B42318;font-weight:bold" role="status" aria-live="polite"></div>
 
             <!-- 備註 -->
             <div
@@ -811,37 +754,6 @@
             <button type="button" class="admin-btn" id="adminAuthCacheBtn" onclick="runAdminAction('adminClearAuthCache')">🔐 更新權限快取</button>
             <div id="adminStatus"></div>
         </div>
-        </div>
-        <section id="equipmentQueryPanel" role="tabpanel" aria-labelledby="equipmentTab" hidden>
-            <h2>機台工時回報狀態</h2>
-            <aside class="equipment-reminder" aria-label="工時回報提醒">
-                <strong>工時回報提醒</strong>
-                <p>機台當班只要有開機作業，回報時間原則上應涵蓋該班別從上班到下班的完整時段，包含加工、架機、調機及停機等時間。</p>
-                <p>請確實填寫各項無效工時，避免因漏報而造成生產效率偏低。</p>
-            </aside>
-            <form id="equipmentQueryForm" class="equipment-filters">
-                <fieldset id="equipmentRange" class="equipment-range">
-                    <legend>查詢範圍</legend>
-                    <div class="equipment-range-options">
-                        <label><input type="radio" name="equipmentRange" value="day" checked>指定日期</label>
-                        <label><input type="radio" name="equipmentRange" value="month">當月全部</label>
-                    </div>
-                </fieldset>
-                <label id="equipmentDateLabel">日期<input type="date" id="equipmentDate" required></label>
-                <label>班別<select id="equipmentShift"><option>白班</option><option>中班</option></select></label>
-                <label id="equipmentHoursLabel" hidden>應有工時<select id="equipmentHours"><option value="510">510 分鐘</option><option value="630">630 分鐘</option></select></label>
-                <div id="equipmentMachinePicker" class="equipment-machine-picker">
-                    <label for="equipmentMachine">機台</label>
-                    <div class="equipment-machine-input">
-                        <input id="equipmentMachine" role="combobox" aria-autocomplete="list" aria-controls="equipmentMachineOptions" aria-expanded="false" autocomplete="off" placeholder="全部機台">
-                        <button type="button" id="equipmentMachineClear" class="equipment-machine-clear" aria-label="清除機台搜尋">×</button>
-                    </div>
-                    <div id="equipmentMachineOptions" class="equipment-machine-options" role="listbox" aria-label="機台搜尋結果" hidden></div>
-                </div>
-                <button type="submit" id="equipmentQueryButton">查詢</button>
-            </form>
-            <div id="equipmentStatusResult" aria-live="polite"></div>
-        </section>
     </div>
 
 </div>
@@ -1225,17 +1137,6 @@ function checkUserPermission(userId, displayName) {
 
     const ROUTINE_CLEANING_EXCLUDED_MACHINES = new Set(['RT-11', 'RT-12', 'PCL-A20-001', 'ARC-05-01']);
 
-function manualWorktimeBudget(duration, shiftMinutes, cleaning, inspection, manualMinutes) {
-  const limit = Math.min(duration, shiftMinutes) - cleaning - inspection;
-  const remaining = limit - manualMinutes;
-  const automatic = [['清潔', cleaning], ['點檢', inspection]].filter(item => item[1] > 0)
-    .map(item => item[0] + ' ' + item[1] + ' 分鐘').join('、');
-  const scope = duration < shiftMinutes ? '本筆' : '本班';
-  const message = limit < 0 ? '系統自動計入的清潔及點檢超過本筆回報時間，請確認開始及結算時間。'
-    : (automatic ? '系統已自動計入' + automatic + '，' : '') + scope + '可填報的其他無效工時最多為 ' + limit + ' 分鐘。';
-  return {limit, remaining, exceeded:remaining < 0, message};
-}
-
     function updateRoutineMinutes() {
         const start = document.getElementById('startTime').value.trim();
         const end = document.getElementById('endTime').value.trim();
@@ -1274,11 +1175,7 @@ function manualWorktimeBudget(duration, shiftMinutes, cleaning, inspection, manu
                 ? `自動計算：清潔 ${cleaning} 分鐘、點檢 ${inspection} 分鐘｜生產區間 ${duration} 分鐘｜無效工時 ${totalInvalid} 分鐘｜有效工時 ${duration - totalInvalid} 分鐘`
                 : '填入完整開始與結算時間後，自動計算清潔、點檢與有效工時。';
         }
-        const budget = manualWorktimeBudget(duration, denominator, cleaning, inspection, otherInvalidMinutes);
-        document.getElementById('remainingInvalidMinutes').textContent = active ? '剩餘可填工時：' + budget.remaining + ' 分鐘' : '剩餘可填工時：請先填寫完整時間';
-        document.getElementById('invalidBudgetWarning').textContent = active && budget.exceeded ? budget.message : '';
-        document.querySelectorAll('#invalidContainer .invalidMin').forEach(input => input.setCustomValidity(active && budget.exceeded ? budget.message : ''));
-        return { cleaning, inspection, budget: {...budget, exceeded:active && budget.exceeded} };
+        return { cleaning, inspection };
     }
 
     function setDefaultInvalidItems() {
@@ -1814,7 +1711,7 @@ function manualWorktimeBudget(duration, shiftMinutes, cleaning, inspection, manu
 
     function unlockFormFields() {
         const fieldsToUnlock = [
-            'endTime', 'workingHoursDisplay', 'qty', 'unitSeconds', 
+            'endTime', 'workingHoursDisplay', 'qty', 'defectQty', 'unitSeconds',
             'addInvalidBtn', 'remark', 'submitBtn'
         ];
 
@@ -1977,6 +1874,7 @@ function fetchLastRecord() {
     const url =
         `${GAS_WEB_APP_URL}` +
         `?action=getLastRecord` +
+        `&loginToken=${encodeURIComponent(lightLoginToken)}` +
         `&date=${encodeURIComponent(date)}` +
         `&shift=${encodeURIComponent(shift)}` +
         `&machine=${encodeURIComponent(machine)}` +
@@ -2781,6 +2679,16 @@ function fetchLastRecord() {
             return;
         }
 
+        const defectField = document.getElementById('defectQty');
+        const defectInput = defectField.value.trim();
+        const defectQty = defectInput === '' ? 0 : Number(defectInput);
+        if ((defectInput !== '' && !/^\d+$/.test(defectInput)) ||
+            !Number.isSafeInteger(defectQty) || defectQty > qty) {
+            alert('不良數量須為非負整數，且不得大於完成數量。');
+            defectField.focus();
+            return false;
+        }
+
         const unitSecondsInput = document.getElementById('unitSeconds').value.trim();
         const unitSeconds = unitSecondsInput !== "" ? Number(Number(unitSecondsInput).toFixed(1)) : 0;
 
@@ -2850,7 +2758,6 @@ function fetchLastRecord() {
 
         // 清潔與點檢由系統產生，員工只填其他無效工時。
         const routine = updateRoutineMinutes();
-        if (routine.budget.exceeded) { alert(routine.budget.message); return; }
         if (routine.cleaning > 0) invalidItems.push({ type: '清潔', min: routine.cleaning });
         if (routine.inspection > 0) invalidItems.push({ type: '點檢', min: routine.inspection });
         totalInvalidMinutes += routine.cleaning + routine.inspection;
@@ -2954,6 +2861,7 @@ function fetchLastRecord() {
             endTime: endTime,
             workingHours: workingHours,
             qty: qty,
+            defectQty: defectQty,
             unitSeconds: unitSeconds,
             invalidItems: invalidItems,
             remark: document.getElementById('remark').value
@@ -2979,6 +2887,7 @@ function fetchLastRecord() {
             <b>開始時間：</b>${data.startTime}<br>
             <b>結束時間：</b>${data.endTime || '（未填）'}<br>
             <b>完成數量：</b>${data.qty} pcs<br>
+            <b>製程產出不良數量(pcs)：</b>${data.defectQty}<br>
             <b>單件工時(sec)：</b>${data.unitSeconds || 0} 秒<br>
         `;
 
@@ -3007,8 +2916,6 @@ function fetchLastRecord() {
     // =========================================================
 
     function executeSubmit() {
-        const routine = updateRoutineMinutes();
-        if (routine.budget.exceeded) { alert(routine.budget.message); return; }
         closeConfirmModal();
 
         document.getElementById('requestIdDisplay').textContent = currentRequestId;
@@ -3114,6 +3021,7 @@ function fetchLastRecord() {
 
     function resetFormAfterSubmit() {
         document.getElementById('qty').value = '';
+        document.getElementById('defectQty').value = '0';
         document.getElementById('unitSeconds').value = '';
         document.getElementById('startTime').value = '';
         document.getElementById('endTime').value = '';
@@ -3232,6 +3140,5 @@ function fetchLastRecord() {
 
 </script>
 
-<script src="equipment-status.js?v=10"></script>
 </body>
 </html>
